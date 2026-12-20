@@ -6,7 +6,7 @@ A complete flight game in the browser. At dusk, the mail plane **Postmark** must
 eight lantern-lit gates down a winding red-rock canyon — Cinder Bend to Ember Mouth —
 then land northbound on the dirt strip at Ember Post before the light goes.
 
-Centre hits pay a bullseye bonus. Fuel, hull and the clock all feed the final score and
+Centre hits pay a bullseye bonus on top of each gate's points, so a tight line through the canyon is worth more than merely clipping every ring. Fuel, hull and the clock all feed the final score and
 delivery grade (S/A/B/C/D). The canyon is forgiving but not free: belly-scrapes cost hull,
 the stall horn is real, and the strip is short.
 
