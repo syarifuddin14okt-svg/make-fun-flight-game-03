@@ -4,7 +4,7 @@
 // mail plane through eight glowing gates down a red-rock canyon at dusk, then land on the mesa
 // strip at Ember Post. This program hands the entry in: it copies game/ and screenshots/ from
 // beside this file to /output and writes /output/dossier.json, the summary the judge reads,
-// with the vendored make.fun library.
+// with the vendored make.fun library (vendor/makefun-game.ts, copied unchanged from the kit).
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
