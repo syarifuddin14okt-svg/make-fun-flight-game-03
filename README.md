@@ -2,6 +2,8 @@
 
 # Ember Canyon Mail Run
 
+<!-- Badges above point at this competition and repo (make-fun-flight-game-03). -->
+
 A complete flight game in the browser. At dusk, the mail plane **Postmark** must thread
 eight lantern-lit gates down a winding red-rock canyon — Cinder Bend to Ember Mouth —
 then land northbound on the dirt strip at Ember Post before the light goes.
